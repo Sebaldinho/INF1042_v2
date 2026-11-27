@@ -1,0 +1,5 @@
+Nombre total d'achats : 8
+Jeux uniques : Galaxy Battle, Pixel Quest, Sky Builder, Speed Zone
+Plateformes uniques : PC, PlayStation, Switch, Xbox
+Client(s) ayant dépensé le plus : Liam (129.97 $)
+Jeu(x) le(s) plus acheté(s) : Galaxy Battle, Speed Zone, Pixel Quest, Sky Builder (2 achat(s))
