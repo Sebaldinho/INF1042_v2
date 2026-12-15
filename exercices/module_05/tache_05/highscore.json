@@ -1,0 +1,11 @@
+{
+  "best_scores": {
+    "facile": 805,
+    "moyen": 810,
+    "difficile": 1075
+  },
+  "show_hud": true,
+  "sound_on": true,
+  "volume": 0.0,
+  "fullscreen": true
+}
